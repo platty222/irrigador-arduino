@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Irrigador Automático</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌱 Irrigador Automático</h1>
+        <p>Sistema inteligente de irrigação com Arduino</p>
+    </header>
+
+    <main>
+
+        <section class="inicio">
+            <h2>Monitoramento da Planta</h2>
+
+            <p>
+                Monitore a umidade do solo e controle
+                o sistema de irrigação através do Arduino.
+            </p>
+        </section>
+
+
+        <section class="status">
+
+            <h2>Status do Sistema</h2>
+
+            <button id="conectarArduino">
+                🔌 Conectar Arduino
+            </button>
+
+            <p id="statusConexao">
+                🔴 Arduino não conectado
+            </p>
+
+
+            <div class="controles">
+
+                <button id="ligarSistema">
+                    🟢 Ligar Sistema
+                </button>
+
+                <button id="desligarSistema">
+                    🔴 Desligar Sistema
+                </button>
+
+            </div>
+
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>💧 Umidade do Solo</h3>
+                    <p id="umidade">--%</p>
+                </div>
+
+                <div class="card">
+                    <h3>⚙️ Bomba</h3>
+                    <p id="bomba">Desligada</p>
+                </div>
+
+                <div class="card">
+                    <h3>🌱 Planta</h3>
+                    <p id="planta">Aguardando Arduino</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="grafico">
+
+            <h2>📊 Umidade do Solo</h2>
+
+            <p>
+                Histórico das leituras reais do sensor.
+            </p>
+
+            <canvas id="graficoUmidade"></canvas>
+
+        </section>
+
+
+        <section class="sobre">
+
+            <h2>Sobre o Projeto</h2>
+
+            <p>
+                Este projeto utiliza Arduino, sensor de
+                umidade do solo, módulo relé e bomba de água.
+            </p>
+
+            <p>
+                O sistema monitora a umidade e controla
+                automaticamente a irrigação.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Projeto Arduino © 2026</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
